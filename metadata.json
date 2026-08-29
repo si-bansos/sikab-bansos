@@ -1,0 +1,11 @@
+{
+  "name": "Remix Remix Remix SI-BANSOS ",
+  "description": "Sistem Informasi Bantuan Sosial Dinas Sosial Kabupaten Bireuen",
+  "requestFramePermissions": [
+    "geolocation",
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
